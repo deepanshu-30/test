@@ -391,15 +391,6 @@ const STATS = [
   { icon:"🏆", num:"2",    label:"Awards Won" },
 ];
 
-const PRICING = [
-  { tier:"Starter", price:"₹2,999", period:"/month", desc:"Perfect for small shops, salons & local businesses", featured:false,
-    features:["WhatsApp Chatbot (Basic)","50 AI Content Pieces","1 Page Website","Email Support","Hindi + English"] },
-  { tier:"Growth", price:"₹7,999", period:"/month", desc:"For growing businesses ready to scale with AI", featured:true,
-    features:["Advanced WhatsApp Bot","150 Content Pieces/month","5 Page Website + SEO","Voice AI Agent (Basic)","Priority Support + Strategy Call"] },
-  { tier:"Business", price:"₹14,999", period:"/month", desc:"Full IT + AI transformation for serious businesses", featured:false,
-    features:["Full Voice AI Agent","Unlimited Content","Custom Web/App Development","Advanced Digital Marketing","Dedicated Account Manager"] },
-];
-
 const TESTIMONIALS = [
   { stars:"★★★★★", text:"DigiInnovate Solutions set up a WhatsApp bot for our restaurant. Now we get orders at 2 AM without any staff. Monthly orders increased by 40%.", name:"Ramesh Gupta", role:"Restaurant Owner, Jaipur", av:"👨‍🍳" },
   { stars:"★★★★★", text:"They built our website and automated our invoice processing. What used to take 3 hours now takes 5 minutes. Best investment we made this year.", name:"Priya Sharma", role:"CA, Jaipur", av:"👩‍💼" },
